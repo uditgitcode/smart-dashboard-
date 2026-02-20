@@ -1,0 +1,155 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body */
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    padding: 20px;
+    color: #333;
+}
+
+/* Main Heading */
+h1 {
+    text-align: center;
+    color: white;
+    margin-bottom: 25px;
+}
+
+/* Section Headings */
+h2 {
+    margin: 20px 0 10px;
+    color: #444;
+}
+
+/* Form */
+#eventForm {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: auto;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Inputs */
+#eventForm input,
+#eventForm select,
+#eventForm textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 6px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+/* Textarea */
+#eventForm textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+/* Buttons */
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    background: #667eea;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #5a6fd6;
+    transform: scale(1.03);
+}
+
+/* Control Buttons */
+#clearAllBtn,
+#addSampleBtn {
+    margin: 10px 5px;
+}
+
+/* Event Container */
+#eventContainer {
+    max-width: 700px;
+    margin: auto;
+}
+
+/* Event Card */
+#eventContainer > div {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 12px 0;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+    position: relative;
+}
+
+/* Event Title */
+#eventContainer h3 {
+    color: #667eea;
+    margin-bottom: 5px;
+}
+
+/* Event Text */
+#eventContainer p {
+    margin: 4px 0;
+    font-size: 14px;
+}
+
+/* Delete Button */
+.deleteBtn {
+    background: #ff4d4d;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 6px 10px;
+    font-size: 12px;
+}
+
+.deleteBtn:hover {
+    background: #e63939;
+}
+
+/* Empty State */
+.empty-state {
+    text-align: center;
+    padding: 20px;
+    color: gray;
+    font-style: italic;
+}
+
+/* DOM Demo */
+#demoContent {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    max-width: 600px;
+    margin: 20px auto;
+    text-align: center;
+    font-weight: bold;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    #eventForm,
+    #eventContainer,
+    #demoContent {
+        width: 95%;
+    }
+
+    button {
+        width: 100%;
+        margin: 5px 0;
+    }
+}
